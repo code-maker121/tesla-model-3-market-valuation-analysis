@@ -68,7 +68,22 @@ Vehicle review priority distribution
 
 Key market statistics
 
+5. Power BI Dashboard
 
+I extended the original Excel-based analysis into an interactive, three-page Power BI report:
+
+- **Market Overview:** Key market statistics, average asking price by model year and trim, and the relationship between mileage and asking price.
+- **Pricing & Risk Analysis:** Benchmark coverage, pricing status distribution, vehicle risk assessment, and potential acquisition opportunities.
+- **Vehicle Review & Detail:** Vehicle-level analysis with interactive slicers, conditional formatting, and drillthrough functionality.
+
+**Power BI Techniques Applied:**
+
+- Data cleaning, transformation, and merging using Power Query
+- Star schema data modeling with fact and dimension tables
+- 12 DAX measures for business metrics and KPIs
+- Interactive slicers, cross-filtering, and drillthrough
+- Conditional formatting using rules, data bars, and color gradients
+- Data validation and semantic model refresh
 
 # Key Findings
 
